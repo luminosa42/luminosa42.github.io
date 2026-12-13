@@ -45,6 +45,12 @@ const AboutSection = () => {
               >
                 Ongoing projects
               </Link>
+              <Link
+                to="/research/ai-safety"
+                className="inline-flex items-center px-4 py-2 rounded-lg border border-primary/30 text-foreground text-sm font-medium hover:bg-primary/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                AI Safety
+              </Link>
             </div>
           </div>
 

@@ -12,6 +12,7 @@ import ArtAndDesignPage from "./pages/interests/ArtAndDesignPage.tsx";
 import CurriculumVitaePage from "./pages/research/CurriculumVitaePage.tsx";
 import TechnicalStackPage from "./pages/research/TechnicalStackPage.tsx";
 import OngoingProjectsPage from "./pages/research/OngoingProjectsPage.tsx";
+import AiSafetyPage from "./pages/research/AiSafetyPage.tsx";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/research/academic-cv" element={<CurriculumVitaePage />} />
           <Route path="/research/tech-stack" element={<TechnicalStackPage />} />
           <Route path="/research/ongoing-projects" element={<OngoingProjectsPage />} />
+          <Route path="/research/ai-safety" element={<AiSafetyPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

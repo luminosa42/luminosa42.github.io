@@ -1,4 +1,4 @@
-import { Moon, Globe, Sparkles, type LucideIcon } from "lucide-react";
+import { Moon, Globe, ShieldCheck, Sparkles, type LucideIcon } from "lucide-react";
 import type { PageAccent } from "@/theme/pageAccent";
 
 export const researchSectionBackLink = {
@@ -35,5 +35,12 @@ export const researchTopics: ResearchTopicItem[] = [
     desc: "Observing high energy astrophysical phenomena through radio waves",
     color: "text-starlight",
     accent: "starlight",
+  },
+  {
+    icon: ShieldCheck,
+    label: "AI Safety",
+    desc: "Reliable, interpretable and human-aligned AI systems",
+    color: "text-primary",
+    accent: "primary",
   },
 ];
