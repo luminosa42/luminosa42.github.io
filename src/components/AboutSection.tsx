@@ -26,21 +26,6 @@ const AboutSection = () => {
               After a long academic career in China, United States and United Kingdom, I am now independent and working on my own projects.
               I am also interested in education and public engagement in science, and I am a passionate advocate for science literacy and critical thinking.
             </p>
-            <div className="pt-2 space-y-3">
-              <h3 className="text-xl md:text-2xl font-semibold font-heading text-foreground">
-                AI Safety
-              </h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Since 2026, I have been working on AI safety and alignment, focusing mainly on theoretical and empirical mechanistic interpretability,
-                as well as their connection to cyber risks. Check out my ongoing projects and publications below. 
-              </p>
-              <Link
-                to="/research/ai-safety"
-                className="inline-flex items-center px-4 py-2 rounded-lg border border-primary/30 text-foreground text-sm font-medium hover:bg-primary/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              >
-                List of projects
-              </Link>
-            </div>
             <div className="pt-2 flex flex-wrap gap-3">
               <Link
                 to="/research/academic-cv"
@@ -82,6 +67,24 @@ const AboutSection = () => {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+
+        <div className="mt-20 max-w-2xl">
+          <h2 className="text-3xl md:text-5xl font-bold font-heading mb-8 text-foreground">
+            AI <span className="text-primary text-glow">Safety</span>
+          </h2>
+          <div className="space-y-6">
+            <p className="text-muted-foreground leading-relaxed">
+              Since 2026, I have been working on AI safety and alignment, focusing mainly on theoretical and empirical mechanistic interpretability,
+              as well as their connection to cyber risks. Check out my ongoing projects and publications below.
+            </p>
+            <Link
+              to="/research/ai-safety"
+              className="inline-flex items-center px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              List of projects
+            </Link>
           </div>
         </div>
       </div>
