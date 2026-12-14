@@ -26,7 +26,7 @@ const HeroSection = () => {
         <h1 className="text-5xl md:text-5xl font-bold font-heading mb-6 text-glow animate-fade-in-up" style={{ animationDelay: "0.2s", opacity: 0 }}>
           <span className="text-foreground">Ying-He Celeste Lü</span>
           <br />
-          <span className="text-primary">Astrophysicist, Educator, Lifelong Learner</span>
+          <span className="text-primary">Astrophysicist, AI Researcher, Educator </span>
         </h1>
 
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-fade-in-up" style={{ animationDelay: "0.4s", opacity: 0 }}>
