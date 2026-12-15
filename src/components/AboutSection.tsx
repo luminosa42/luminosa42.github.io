@@ -34,12 +34,6 @@ const AboutSection = () => {
                 Academic CV
               </Link>
               <Link
-                to="/research/tech-stack"
-                className="inline-flex items-center px-4 py-2 rounded-lg border border-primary/30 text-foreground text-sm font-medium hover:bg-primary/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              >
-                Tech Stack
-              </Link>
-              <Link
                 to="/research/ongoing-projects"
                 className="inline-flex items-center px-4 py-2 rounded-lg border border-primary/30 text-foreground text-sm font-medium hover:bg-primary/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
@@ -79,12 +73,20 @@ const AboutSection = () => {
               Since 2026, I have been working on AI safety and alignment, focusing mainly on theoretical and empirical mechanistic interpretability,
               as well as their connection to cyber risks. Check out my ongoing projects and publications below.
             </p>
-            <Link
-              to="/research/ai-safety"
-              className="inline-flex items-center px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-            >
-              List of projects
-            </Link>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                to="/research/ai-safety"
+                className="inline-flex items-center px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                List of projects
+              </Link>
+              <Link
+                to="/research/tech-stack"
+                className="inline-flex items-center px-4 py-2 rounded-lg border border-primary/30 text-foreground text-sm font-medium hover:bg-primary/10 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Tech Stack
+              </Link>
+            </div>
           </div>
         </div>
       </div>

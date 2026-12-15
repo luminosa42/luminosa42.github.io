@@ -13,47 +13,63 @@ const AiSafetyPage = () => {
       backTo={researchSectionBackLink}
     >
       <p>
-        AI safety is a growing area of my interest, with a focus on how technical systems can remain
-        dependable, understandable, and useful in practice while supporting human oversight.
+        An ongoing list of projects and research directions.
       </p>
 
       <h2 className="text-xl md:text-2xl font-semibold font-heading text-foreground pt-2">
-        Areas of interest
+        Mechanistic Interpretability
       </h2>
       <div className="grid gap-4 md:grid-cols-2">
         <section className="rounded-xl border border-primary/25 bg-primary/5 p-5 space-y-2">
-          <h3 className="font-semibold text-foreground">Reliability & Robustness</h3>
+          <h3 className="font-semibold text-foreground">Causal Intervention for Linear Probes</h3>
           <p>
-            Measuring model failure modes, uncertainty, distribution shifts, and behaviour under
-            adverse or unexpected inputs.
+            Testing whether a linear probe that can read deception from the model is also the direction the model uses to produce it.
+            This is done by intervening on the model's activations during generation and comparing against random-direction controls.
+            {" "}
+            <a
+              href="https://github.com/luminosa42/linear_deception"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary underline underline-offset-4 hover:opacity-80"
+            >
+              GitHub link
+            </a>
+            {" · "}
+            <span
+              aria-disabled="true"
+              className="text-primary/60 underline underline-offset-4 decoration-dotted cursor-not-allowed"
+            >
+              Publication
+            </span>{" "}
+            <span className="text-muted-foreground/80">(to be updated)</span>
           </p>
         </section>
         <section className="rounded-xl border border-primary/25 bg-primary/5 p-5 space-y-2">
-          <h3 className="font-semibold text-foreground">Interpretability</h3>
+          <h3 className="font-semibold text-foreground">LLM Forecast</h3>
           <p>
-            Developing methods that make model decisions, representations, and limitations easier
-            for people to inspect and understand.
+            Developing statistical methods that forecast rare LLM behaviors, such as hallucinations, deception, and other misaligned outputs.
           </p>
+          <span className="inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+            Ongoing project
+          </span>
         </section>
         <section className="rounded-xl border border-primary/25 bg-primary/5 p-5 space-y-2">
-          <h3 className="font-semibold text-foreground">Human Alignment</h3>
+          <h3 className="font-semibold text-foreground">Theoretical Alignment</h3>
           <p>
-            Studying how AI systems can follow human intentions, support informed decision-making,
-            and remain accountable to users and institutions.
+            Exploring theoretical frameworks for alignment, including formalizing the concept of human-aligned objectives,
+            and developing algorithms that ensure AI systems adhere to these objectives.
           </p>
+          <span className="inline-flex items-center rounded-full border border-primary/30 bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary">
+            Ongoing project
+          </span>
         </section>
         <section className="rounded-xl border border-primary/25 bg-primary/5 p-5 space-y-2">
-          <h3 className="font-semibold text-foreground">Safe Research Workflows</h3>
+          <h3 className="font-semibold text-foreground">Miscellaneous</h3>
           <p>
-            Applying validation, monitoring, access controls, and human review to scientific and
-            software workflows that use AI assistance.
+            Other interests include AI control, evaluation of interpretability methods, and the intersection of AI safety with cybersecurity.
           </p>
         </section>
       </div>
-
-      <p className="text-sm border-l-2 border-primary/40 pl-4 italic text-muted-foreground/90">
-        Projects, publications, and practical experiments in this area will be added as they develop.
-      </p>
     </InterestPageShell>
   );
 };
